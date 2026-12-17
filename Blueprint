@@ -1,0 +1,13 @@
+Co musi robić aplikacja?
+-Możliwość dodawania różnych liczników z poziomu aplikacji
+-jakiś prosty interfejs użytkownika do zarządzania licznikami
+-najdłuższa passa na danym liczniku zapisywana
+-zapisywanie pass, najdłuższych pass itd.
+-przyjemny interfejs passy 
+-Możliwość ustawiania celów dla liczników
+-Możliwość ustawiania powiadomień dla liczników
+-Możliwość ustawienia alarmów według godziny (coś w rodzaju przypomnienia)
+do liczników
+-Dostęp do kalendarza w celu zerowania passy w przypadku nieaktywności
+-Możliwość synchronizacji danych między różnymi urządzeniami
+-Użyć jak najmniej AI
