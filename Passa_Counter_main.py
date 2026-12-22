@@ -440,15 +440,15 @@ def start_passa():
     rt = tk.Button(root, height=50, width=5, text=">", command=right, bg=BUTTON_BACKGROUND)
     lt.pack(side="left", padx=10, pady=10)
     rt.pack(side="right", padx=10, pady=10)
-    tk.Button(
-        root,
-        text="Menu",
-        command=main_meni,
-        bg=BUTTON_BACKGROUND,
-        width=8,
-    ).place(relx=0.5, rely=0.02, anchor="n")
     vcmd = (root.register(sprawdz), "%P")
     if 0 <= index < len(passas):
+        tk.Button(
+            root,
+            text="Menu",
+            command=main_meni,
+            bg=BUTTON_BACKGROUND,
+            width=8,
+        ).place(relx=0.5, rely=0.02, anchor="n")
         selected_passa = passas[index]
         delete_button = tk.Button(root, text="X",width=3, height=2, command=delete_passa, bg=BUTTON_BACKGROUND)
         delete_button.place(relx=0.90, rely=0.02, anchor="ne",)
@@ -534,7 +534,7 @@ def start_passa():
             text="Back to menu",
             command=main_meni,
             bg=BUTTON_BACKGROUND,
-        ).pack(pady=10)
+        ).pack( )
 
 def options_menu():
     global tipe, type_button
@@ -764,6 +764,8 @@ def update_bar(bar):
 
 root = tk.Tk()
 root.title("Passa Counter")
+root.resizable(False, False)
+root.attributes("-fullscreen", False)
 root.iconbitmap(str(ASSET_DIR / "fire.ico"))
 root.geometry("800x600")
 load_settings()
